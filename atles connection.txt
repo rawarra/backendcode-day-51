@@ -1,0 +1,3 @@
+username = raandroidi7_db_user
+
+password = mMdyrQH3FpKTt2OO
